@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /thank-you/
+Disallow: /bonus/thanks/
+
+Sitemap: https://weddinggodmother.co.uk/sitemap.xml
